@@ -1,0 +1,1 @@
+jar cvfm SKK.jar manifest.txt -C ./ .
